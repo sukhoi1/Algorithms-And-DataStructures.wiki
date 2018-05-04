@@ -34,7 +34,7 @@ https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedl
      * Otherwise - Quicksort algorithm - in the worst case O(n log n).
 
 ### Example
-`struct Point
+``struct Point
  {
    public int x;
    public int y;
@@ -49,4 +49,4 @@ static void Main(string[] args)
     var array = new Point[10];
     array[0] = p;
     array[0].x = 90; // good
-}`
+}``
