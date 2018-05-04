@@ -11,6 +11,8 @@ https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedl
 * **Memory** There is one benefit to LinkedList over List (this is .net specific): since the List is backed by an internal array, it is allocated in one contiguous block. If that allocated block exceeds 85000 bytes in size, it will be allocated on the Large Object Heap, a non-compactable generation. Depending on the size, this can lead to heap fragmentation, a mild form of memory leak;
 * **Most efficient for sequential data**: deleting the first entry, a linked list will nearly always be significantly faster, as there is no searching or moving/copying to do. A List would require moving everything up a spot to accommodate the new item, making prepending an O(N) operation;
 
+![](https://i.stack.imgur.com/iBz6V.png)
+
 ### DataStructures: Array, List, LinkedList, HashSet
 
 ### Array
