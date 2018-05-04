@@ -1,4 +1,4 @@
-### List vs LinkedList
+### List vs LinkedList (Memory, Add-Remove, Interface)
 
 https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedlist
 
