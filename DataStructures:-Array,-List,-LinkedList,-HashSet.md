@@ -33,7 +33,7 @@ https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedl
      * Heapsort - number of partitions exceeds 2 * LogN, where N is the range of the input array - O(n log n);
      * Otherwise - Quicksort algorithm - in the worst case O(n log n).
 
-### Example
+### Example Collection vs Array on Value Type
 ```
 struct Point
 {
