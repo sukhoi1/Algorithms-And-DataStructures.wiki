@@ -1,3 +1,5 @@
 ### Sync Block Index and Lock
 This index has multiple purposes: 
-* As implied by its name it is used for synchronization, whenever the "lock" keyword is used
+* As implied by its name it is used for synchronization, whenever the "lock" keyword is used;
+* It is also used as the default hash code for Object.GetHashCode() (does not provide the best distribution properties for a hash code, but it meets the minimum requirements for a hash code for reference equality);
+* But is there any information about structure of SyncBlockIndex? No.
