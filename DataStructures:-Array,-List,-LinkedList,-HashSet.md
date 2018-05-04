@@ -1,5 +1,7 @@
 > System.Array **abstract class** is derived from System.Object => arrays are always reference types, allocated on managed heap.
 
+* CLR team didn't want System.Array to implement IEnumarable<T>, ICollection<T> and IList<T> because of issues to multi-dim arrays. CLR performs a little trick when single-dim, zero-lower bound array type is created, CLR automatically makes array implement IEnumarable<T>, ICollection<T> and IList<T> for T and all base types as long as they are reference types.
+
 ### List vs LinkedList (Add-Remove and Memory, Interface)
 
 https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedlist
