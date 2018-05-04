@@ -33,7 +33,7 @@ https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedl
      * Heapsort - number of partitions exceeds 2 * LogN, where N is the range of the input array - O(n log n);
      * Otherwise - Quicksort algorithm - in the worst case O(n log n).
 
-### Example Collection vs Array on Value Type
+### Example: Collection vs Array on Value Type
 ```
 struct Point
 {
@@ -47,6 +47,7 @@ static void Main(string[] args)
     var list = new List<Point>(10);
     list.Add(p);
     list[0].x = 90; // compilation error
+
     var array = new Point[10];
     array[0] = p;
     array[0].x = 90; // good
