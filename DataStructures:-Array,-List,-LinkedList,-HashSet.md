@@ -1,3 +1,5 @@
+> System.Array abstract class is derived from System.Object, hence arrays are always reference types.
+
 ### List vs LinkedList (Add-Remove and Memory, Interface)
 
 https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedlist
