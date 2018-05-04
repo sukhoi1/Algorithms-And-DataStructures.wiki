@@ -1,4 +1,4 @@
-> System.Array abstract class is derived from System.Object => arrays are always reference types.
+> System.Array abstract class is derived from System.Object => arrays are always reference types, allocated on managed heap.
 
 ### List vs LinkedList (Add-Remove and Memory, Interface)
 
