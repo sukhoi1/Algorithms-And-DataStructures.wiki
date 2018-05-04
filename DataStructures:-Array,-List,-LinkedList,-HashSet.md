@@ -3,7 +3,7 @@
 https://stackoverflow.com/questions/169973/when-should-i-use-a-list-vs-a-linkedlist
 
 ### 
-* Internally, List<T> is backed by an array (provides a very compact representation in memory);
+* **Array**: List<T> is backed by an array (provides a very compact representation in memory);
 
 ### LinkedList<T> (better to say Linked Collection as ICollection, but not IList)
 * **Is not even IList<T>** (LinkedList<T> is more cumbersome to use);
